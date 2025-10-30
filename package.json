@@ -1,0 +1,15 @@
+{
+  "name": "m3u-checker",
+  "version": "1.0.0",
+  "main": "m3u-checker.js",
+  "scripts": {
+    "check": "node m3u-checker.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.1"
+  }
+}
